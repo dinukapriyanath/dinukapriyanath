@@ -1,22 +1,22 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071B16,50:126B50,100:00C98D&height=220&section=header&text=DINUKA%20PRIYANATH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student&descSize=17&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:071B16,50:126B50,100:00C98D\&height=220\&section=header\&text=DINUKA%20PRIYANATH\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student\&descSize=17\&descAlignY=60\&animation=twinkling)" width="100%" />
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B16,50:126B50,100:00C98D&height=220&section=header&text=DINUKA%20PRIYANATH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student&descSize=17&descAlignY=60&animation=twinkling" width="100%" />
 
+<br/>
 
-\<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9A0&center=true&vCenter=true&width=650&height=80&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+TypeScript;Building+Modern+Web+Applications;Exploring+AI+Systems)](https://git.io/typing-svg)
 
+<br/>
 
-\
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/dinuka-priyanath)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/dinukapriyanath)
 
+</div>
 
-\<img src="[https://user-images.githubusercontent.com/74038190/216656977-7ba7e8e3-6b89-4e6d-8f47-5b6e5e6e8b5e.gif](https://user-images.githubusercontent.com/74038190/216656977-7ba7e8e3-6b89-4e6d-8f47-5b6e5e6e8b5e.gif)" width="100%">
-
-\</div>
+---
 
 ## 👨‍💻 About Me
-
-\<img align="right" alt="Coding Animation" width="280" src="[https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif](https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif)"/>
 
 Hey! I'm **Dinuka Priyanath**, a Full Stack Developer and Software Engineering undergraduate from Sri Lanka 🇱🇰.
 
@@ -29,197 +29,3 @@ I enjoy building modern, responsive web applications and solving real-world prob
 - 🧠 Interested in Software Architecture & System Design
 - 🌱 Always learning and improving
 - 🤝 Open to collaborations and internship opportunities
-
-\<br clear="right"/>
-
-## 🛠️ Tech Arsenal
-
-\<div align="center">
-
-**Programming Languages**
-
-\<img src="[https://skillicons.dev/icons?i=js,ts,java,python,html,css&theme=dark](https://skillicons.dev/icons?i=js,ts,java,python,html,css\&theme=dark)" />
-
-**Frontend Development**
-
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma\&theme=dark)" />
-
-**Backend & Database**
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql\&theme=dark)" />
-
-**Tools & Platforms**
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,npm,docker\&theme=dark)" />
-
-\</div>
-
-## 💡 Skills & Expertise
-
-| Area                | Technologies & Skills                                         |
-| :------------------ | :------------------------------------------------------------ |
-| Frontend            | React, Next.js, TypeScript, JavaScript                        |
-| Backend             | Node.js, Express.js, REST APIs                                |
-| Database            | MongoDB, MySQL                                                |
-| UI/UX               | Tailwind CSS, Responsive Design, Figma                        |
-| Development         | Git, GitHub, Debugging, API Integration                       |
-| Currently Exploring | AI Applications, System Design, Advanced Software Engineering |
-
-## 🚀 Featured Projects
-
-\<div align="center">
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🌴 CeylonAI – Sri Lanka Tourism
-
-An AI-powered tourism platform designed to help travellers explore Sri Lanka with intelligent travel recommendations.
-
-**Tech Stack**
-
-
-\
-
-
-- AI travel guide
-- Destination discovery
-- Travel recommendations
-- Interactive route maps
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🚛 Smart Garbage Truck Tracking
-
-A smart tracking solution designed to improve municipal waste collection transparency.
-
-**Tech Stack**
-
-
-\
-
-
-- Real-time vehicle tracking
-- Collection monitoring
-- Route optimisation
-- Citizen transparency
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### 🐟 Fishermen Support Platform
-
-A digital platform designed to support Sri Lankan fishermen through useful information and online services.
-
-**Features**
-
-- Weather information
-- Fish market price updates
-- Fish selling support
-- Mobile-friendly experience
-
-\</td> \<td width="50%" valign="top">
-
-### 🍽️ Ceylon Spice Bites
-
-A modern restaurant website focused on an engaging and responsive customer experience.
-
-**Tech Stack**
-
-
-\
-
-
-- Responsive UI
-- Modern restaurant design
-- Interactive components
-- Smooth animations
-
-\</td> \</tr> \</table>
-
-\</div>
-
-> **More projects:** Explore my repositories at [github.com/dinukapriyanath](https://github.com/dinukapriyanath).
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=dinukapriyanath&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9A0&icon_color=00D9A0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=dinukapriyanath\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9A0\&icon_color=00D9A0\&text_color=FFFFFF)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dinukapriyanath&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9A0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=dinukapriyanath\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9A0\&text_color=FFFFFF)" />
-
-\<br/>\<br/>
-
-\<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=dinukapriyanath&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9A0&fire=00D9A0&currStreakLabel=00D9A0](https://github-readme-streak-stats.herokuapp.com/?user=dinukapriyanath\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9A0\&fire=00D9A0\&currStreakLabel=00D9A0)" />
-
-\<br/>\<br/>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=dinukapriyanath&bg_color=0D1117&color=00D9A0&line=00D9A0&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=dinukapriyanath\&bg_color=0D1117\&color=00D9A0\&line=00D9A0\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" />
-
-\</div>
-
-## 🐍 Contribution Snake
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/dinukapriyanath/dinukapriyanath/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/dinukapriyanath/dinukapriyanath/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub contribution snake"/>
-
-*Watch the snake eat my GitHub contributions!*
-
-\</div>
-
-## 🏆 GitHub Trophies
-
-\<div align="center">
-
-\<img src="[https://github-profile-trophy.vercel.app/?username=dinukapriyanath&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=dinukapriyanath\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" width="100%" alt="GitHub Trophies"/>
-
-\</div>
-
-## ⚡ Quick Facts
-
-\<div align="center">
-
-|     |                                               |
-| :-: | :-------------------------------------------- |
-|  🧠 | Passionate about problem-solving              |
-|  💻 | Love building full-stack applications         |
-|  🔍 | Enjoy debugging and learning new technologies |
-|  🚀 | Interested in innovative software solutions   |
-|  🌱 | Constantly improving my development skills    |
-|  ☕  | Coffee + Code = Productivity                  |
-
-\</div>
-
-## 🤝 Let's Connect
-
-\<div align="center">
-
-I'm always interested in connecting with developers, collaborating on exciting projects, and exploring new opportunities.
-
-\<br/>
-
-
-
-\
-
-
-\<br/>
-
-
-
-\</div>
-
----
-
-\<div align="center">
-
-### 💚 Thanks for visiting my profile!
-
-*"Great software is built with curiosity, creativity, and continuous learning."*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071B16,50:126B50,100:00C98D&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071B16,50:126B50,100:00C98D\&height=130\&section=footer)" width="100%"/>
-
-\</div>
