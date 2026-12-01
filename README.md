@@ -1,144 +1,225 @@
-<div align="center">
+&#x20;\<div align="center">
 
-```
-██████╗ ██╗███╗   ██╗██╗   ██╗██╗  ██╗ █████╗
-██╔══██╗██║████╗  ██║██║   ██║██║ ██╔╝██╔══██╗
-██║  ██║██║██╔██╗ ██║██║   ██║█████╔╝ ███████║
-██║  ██║██║██║╚██╗██║██║   ██║██╔═██╗ ██╔══██║
-██████╔╝██║██║ ╚████║╚██████╔╝██║  ██╗██║  ██║
-╚═════╝ ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
-```
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071B16,50:126B50,100:00C98D&height=220&section=header&text=DINUKA%20PRIYANATH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student&descSize=17&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:071B16,50:126B50,100:00C98D\&height=220\&section=header\&text=DINUKA%20PRIYANATH\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student\&descSize=17\&descAlignY=60\&animation=twinkling)" width="100%" />
 
-# Hey there, I'm **Dinuka Priyanath** 👋
 
-**Full Stack Developer** · **Software Engineering Student** · **Sri Lanka 🇱🇰**
 
-*Crafting modern web experiences and intelligent systems — one commit at a time.*
+\<br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=500&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%2F+Next.js+%2F+Node.js;Building+the+Future%2C+One+PR+at+a+Time)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dinuka-priyanath)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinukapriyanath)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](#)
+\
 
-</div>
+
+\<img src="[https://user-images.githubusercontent.com/74038190/216656977-7ba7e8e3-6b89-4e6d-8f47-5b6e5e6e8b5e.gif](https://user-images.githubusercontent.com/74038190/216656977-7ba7e8e3-6b89-4e6d-8f47-5b6e5e6e8b5e.gif)" width="100%">
+
+\</div>
+
+## 👨‍💻 About Me
+
+\<img align="right" alt="Coding Animation" width="280" src="[https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif](https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif)"/>
+
+Hey! I'm **Dinuka Priyanath**, a Full Stack Developer and Software Engineering undergraduate from Sri Lanka 🇱🇰.
+
+I enjoy building modern, responsive web applications and solving real-world problems through technology.
+
+- 🎓 Final-year Computing Student
+- 💻 Full Stack Web Development
+- ⚡ Next.js, React & TypeScript
+- 🤖 Exploring AI-powered applications
+- 🧠 Interested in Software Architecture & System Design
+- 🌱 Always learning and improving
+- 🤝 Open to collaborations and internship opportunities
+
+\<br clear="right"/>
+
+## 🛠️ Tech Arsenal
+
+\<div align="center">
+
+**Programming Languages**
+
+\<img src="[https://skillicons.dev/icons?i=js,ts,java,python,html,css&theme=dark](https://skillicons.dev/icons?i=js,ts,java,python,html,css\&theme=dark)" />
+
+**Frontend Development**
+
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma\&theme=dark)" />
+
+**Backend & Database**
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql\&theme=dark)" />
+
+**Tools & Platforms**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,npm,docker\&theme=dark)" />
+
+\</div>
+
+## 💡 Skills & Expertise
+
+| Area                | Technologies & Skills                                         |
+| :------------------ | :------------------------------------------------------------ |
+| Frontend            | React, Next.js, TypeScript, JavaScript                        |
+| Backend             | Node.js, Express.js, REST APIs                                |
+| Database            | MongoDB, MySQL                                                |
+| UI/UX               | Tailwind CSS, Responsive Design, Figma                        |
+| Development         | Git, GitHub, Debugging, API Integration                       |
+| Currently Exploring | AI Applications, System Design, Advanced Software Engineering |
+
+## 🚀 Featured Projects
+
+\<div align="center">
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🌴 CeylonAI – Sri Lanka Tourism
+
+An AI-powered tourism platform designed to help travellers explore Sri Lanka with intelligent travel recommendations.
+
+**Tech Stack**
+
+
+\
+
+
+- AI travel guide
+- Destination discovery
+- Travel recommendations
+- Interactive route maps
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🚛 Smart Garbage Truck Tracking
+
+A smart tracking solution designed to improve municipal waste collection transparency.
+
+**Tech Stack**
+
+
+\
+
+
+- Real-time vehicle tracking
+- Collection monitoring
+- Route optimisation
+- Citizen transparency
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 🐟 Fishermen Support Platform
+
+A digital platform designed to support Sri Lankan fishermen through useful information and online services.
+
+**Features**
+
+- Weather information
+- Fish market price updates
+- Fish selling support
+- Mobile-friendly experience
+
+\</td> \<td width="50%" valign="top">
+
+### 🍽️ Ceylon Spice Bites
+
+A modern restaurant website focused on an engaging and responsive customer experience.
+
+**Tech Stack**
+
+
+\
+
+
+- Responsive UI
+- Modern restaurant design
+- Interactive components
+- Smooth animations
+
+\</td> \</tr> \</table>
+
+\</div>
+
+> **More projects:** Explore my repositories at [github.com/dinukapriyanath](https://github.com/dinukapriyanath).
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=dinukapriyanath&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9A0&icon_color=00D9A0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=dinukapriyanath\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9A0\&icon_color=00D9A0\&text_color=FFFFFF)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dinukapriyanath&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9A0&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=dinukapriyanath\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9A0\&text_color=FFFFFF)" />
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=dinukapriyanath&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9A0&fire=00D9A0&currStreakLabel=00D9A0](https://github-readme-streak-stats.herokuapp.com/?user=dinukapriyanath\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9A0\&fire=00D9A0\&currStreakLabel=00D9A0)" />
+
+\<br/>\<br/>
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=dinukapriyanath&bg_color=0D1117&color=00D9A0&line=00D9A0&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=dinukapriyanath\&bg_color=0D1117\&color=00D9A0\&line=00D9A0\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" />
+
+\</div>
+
+## 🐍 Contribution Snake
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/dinukapriyanath/dinukapriyanath/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/dinukapriyanath/dinukapriyanath/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub contribution snake"/>
+
+*Watch the snake eat my GitHub contributions!*
+
+\</div>
+
+## 🏆 GitHub Trophies
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=dinukapriyanath&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=dinukapriyanath\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" width="100%" alt="GitHub Trophies"/>
+
+\</div>
+
+## ⚡ Quick Facts
+
+\<div align="center">
+
+|     |                                               |
+| :-: | :-------------------------------------------- |
+|  🧠 | Passionate about problem-solving              |
+|  💻 | Love building full-stack applications         |
+|  🔍 | Enjoy debugging and learning new technologies |
+|  🚀 | Interested in innovative software solutions   |
+|  🌱 | Constantly improving my development skills    |
+|  ☕  | Coffee + Code = Productivity                  |
+
+\</div>
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+I'm always interested in connecting with developers, collaborating on exciting projects, and exploring new opportunities.
+
+\<br/>
+
+
+
+\
+
+
+\<br/>
+
+
+
+\</div>
 
 ---
 
-## 🧠 About Me
+\<div align="center">
 
-```javascript
-const dinuka = {
-  role:        "Full Stack Developer",
-  education:   "Final Year Computing Student 🎓",
-  location:    "Sri Lanka 🇱🇰",
-  currently:   ["Advanced Web Dev", "AI Systems", "Modern Web Apps"],
-  goal:        "Professional Software Engineer 🎯",
-  available:   true,
-  funFact:     "I debug with console.log and I'm not ashamed 😄"
-};
-```
+### 💚 Thanks for visiting my profile!
 
----
+*"Great software is built with curiosity, creativity, and continuous learning."*
 
-## ⚡ Tech Stack
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071B16,50:126B50,100:00C98D&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071B16,50:126B50,100:00C98D\&height=130\&section=footer)" width="100%"/>
 
-<div align="center">
-
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🔧 Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### 🛠 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-</div>
-
----
-
-## 🔥 Featured Projects
-
-<div align="center">
-
-| 🍽 Ceylon Spice Bites | 🚗 Vehicle GPS Tracker | 🐟 Fishermen Support App |
-|:---:|:---:|:---:|
-| Modern restaurant website | Smart urban council monitoring | Mobile platform for fishermen |
-| `Next.js` `Tailwind CSS` `TypeScript` | `GPS Tracking` `Real-time Data` | `Weather` `Market Prices` `Commerce` |
-| [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/dinukapriyanath) | [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/dinukapriyanath) | [![Repo](https://img.shields.io/badge/View-Repo-181717?style=flat-square&logo=github)](https://github.com/dinukapriyanath) |
-
-</div>
-
-### 🍽 Ceylon Spice Bites — Restaurant Website
-> A visually stunning, performance-optimised restaurant website built with **Next.js**, **Tailwind CSS**, and **TypeScript**. Features smooth animations, a dynamic menu, and a fully responsive design.
-
-### 🚗 Vehicle GPS Tracking System
-> A smart vehicle tracking platform designed for **Urban Council monitoring and transparency** — enabling real-time fleet visibility and accountability.
-
-### 🐟 Fishermen Support Mobile App
-> A mobile-first platform empowering Sri Lankan fishermen with:
-> - 🌦 **Real-time weather updates** for safe navigation
-> - 📈 **Live market price tracking** for better deals
-> - 🛒 **Fish selling support** to reach more buyers
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dinukapriyanath&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&ring_color=00D9FF" height="165" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinukapriyanath&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" height="165" alt="Top Languages"/>
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=dinukapriyanath&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF)
-
-</div>
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dinukapriyanath&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B6B&area=true&hide_border=true)
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-💼 Open to **collaborations**, **internships**, and **exciting projects**
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dinuka-priyanath)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
-[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](#)
-
-</div>
-
----
-
-<div align="center">
-
-*"Code is like humor. When you have to explain it, it's bad." – Cory House*
-
-⭐ **Star this profile if you like what you see!**
-
-![Profile Views](https://komarev.com/ghpvc/?username=dinukapriyanath&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
+\</div>
